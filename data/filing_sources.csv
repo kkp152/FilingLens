@@ -1,0 +1,21 @@
+ticker,company,fiscal_year,form,accession,filing_date,report_date,source_url
+NVDA,NVIDIA Corporation,2021,10-K,0001045810-21-000010,2021-02-26,2021-01-31,https://www.sec.gov/Archives/edgar/data/1045810/000104581021000010/nvda-20210131.htm
+NVDA,NVIDIA Corporation,2022,10-K,0001045810-22-000036,2022-03-18,2022-01-30,https://www.sec.gov/Archives/edgar/data/1045810/000104581022000036/nvda-20220130.htm
+NVDA,NVIDIA Corporation,2023,10-K,0001045810-23-000017,2023-02-24,2023-01-29,https://www.sec.gov/Archives/edgar/data/1045810/000104581023000017/nvda-20230129.htm
+NVDA,NVIDIA Corporation,2024,10-K,0001045810-24-000029,2024-02-21,2024-01-28,https://www.sec.gov/Archives/edgar/data/1045810/000104581024000029/nvda-20240128.htm
+AMD,"Advanced Micro Devices, Inc.",2021,10-K,0000002488-22-000016,2022-02-03,2021-12-25,https://www.sec.gov/Archives/edgar/data/2488/000000248822000016/amd-20211225.htm
+AMD,"Advanced Micro Devices, Inc.",2022,10-K,0000002488-23-000047,2023-02-27,2022-12-31,https://www.sec.gov/Archives/edgar/data/2488/000000248823000047/amd-20221231.htm
+AMD,"Advanced Micro Devices, Inc.",2023,10-K,0000002488-24-000012,2024-01-31,2023-12-30,https://www.sec.gov/Archives/edgar/data/2488/000000248824000012/amd-20231230.htm
+AMD,"Advanced Micro Devices, Inc.",2024,10-K,0000002488-25-000012,2025-02-05,2024-12-28,https://www.sec.gov/Archives/edgar/data/2488/000000248825000012/amd-20241228.htm
+INTC,Intel Corporation,2021,10-K,0000050863-22-000007,2022-01-27,2021-12-25,https://www.sec.gov/Archives/edgar/data/50863/000005086322000007/intc-20211225.htm
+INTC,Intel Corporation,2022,10-K,0000050863-23-000006,2023-01-27,2022-12-31,https://www.sec.gov/Archives/edgar/data/50863/000005086323000006/intc-20221231.htm
+INTC,Intel Corporation,2023,10-K,0000050863-24-000010,2024-01-26,2023-12-30,https://www.sec.gov/Archives/edgar/data/50863/000005086324000010/intc-20231230.htm
+INTC,Intel Corporation,2024,10-K,0000050863-25-000009,2025-01-31,2024-12-28,https://www.sec.gov/Archives/edgar/data/50863/000005086325000009/intc-20241228.htm
+QCOM,QUALCOMM Incorporated,2021,10-K,0001728949-21-000076,2021-11-03,2021-09-26,https://www.sec.gov/Archives/edgar/data/804328/000172894921000076/qcom-20210926.htm
+QCOM,QUALCOMM Incorporated,2022,10-K,0000804328-22-000021,2022-11-02,2022-09-25,https://www.sec.gov/Archives/edgar/data/804328/000080432822000021/qcom-20220925.htm
+QCOM,QUALCOMM Incorporated,2023,10-K,0000804328-23-000055,2023-11-01,2023-09-24,https://www.sec.gov/Archives/edgar/data/804328/000080432823000055/qcom-20230924.htm
+QCOM,QUALCOMM Incorporated,2024,10-K,0000804328-24-000075,2024-11-06,2024-09-29,https://www.sec.gov/Archives/edgar/data/804328/000080432824000075/qcom-20240929.htm
+TXN,Texas Instruments Incorporated,2021,10-K,0000097476-22-000009,2022-02-04,2021-12-31,https://www.sec.gov/Archives/edgar/data/97476/000009747622000009/txn-20211231.htm
+TXN,Texas Instruments Incorporated,2022,10-K,0000097476-23-000007,2023-02-03,2022-12-31,https://www.sec.gov/Archives/edgar/data/97476/000009747623000007/txn-20221231.htm
+TXN,Texas Instruments Incorporated,2023,10-K,0000097476-24-000007,2024-02-02,2023-12-31,https://www.sec.gov/Archives/edgar/data/97476/000009747624000007/txn-20231231.htm
+TXN,Texas Instruments Incorporated,2024,10-K,0000097476-25-000007,2025-02-14,2024-12-31,https://www.sec.gov/Archives/edgar/data/97476/000009747625000007/txn-20241231.htm
