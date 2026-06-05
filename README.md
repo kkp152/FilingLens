@@ -28,7 +28,7 @@ The cached dataset covers fiscal 2021-2024, giving 20 annual 10-K filings. The a
 ## Run Locally
 
 ```bash
-cd "/Users/kkp_12/Documents/New project"
+cd $locationFolder
 python3 -m venv .venv
 source .venv/bin/activate
 pip install -r requirements.txt
@@ -40,16 +40,6 @@ Then open the local URL Streamlit prints, usually `http://localhost:8501`.
 ## API Key
 
 No API key is required for the dashboard to run. SEC EDGAR data is public and the default Q&A path uses local retrieval plus deterministic metric calculations.
-
-An OpenAI API key is optional. If you set `OPENAI_API_KEY`, the Q&A tab enables LLM synthesis through LangChain with the retrieved filing context. Without the key, the app still answers supported analytical questions and refuses unsupported ones.
-
-```bash
-export OPENAI_API_KEY="your_key_here"
-export OPENAI_MODEL="gpt-4.1-mini"  # optional
-streamlit run app.py
-```
-
-Do not commit API keys to GitHub. Use environment variables locally and Streamlit secrets in deployment.
 
 ## Refresh SEC Data
 
